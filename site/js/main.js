@@ -118,7 +118,7 @@
       try { document.execCommand('copy'); } catch {}
       ta.remove();
     }
-    say('已複製！貼上傳給小姑姑就可以了。');
+    say('已複製！到小姑姑的 LINE 貼上傳送就可以了。');
     copyBtn.classList.add('done');
     clearTimeout(copyBtn._t); copyBtn._t = setTimeout(() => copyBtn.classList.remove('done'), 2500);
   });
